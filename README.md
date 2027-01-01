@@ -17,7 +17,7 @@ Note that these examples may not take into account good security practices, for 
 <?php
 $year = file_get_contents('https://raw.github.com/asgrim/year/master/en/currentYear');
 
-echo $year; // 2025
+echo $year; // 2027
 ```
 
 ### Ruby
@@ -25,7 +25,7 @@ echo $year; // 2025
 ```ruby
 require 'net/http'
 year = Net::HTTP.get_response(URI.parse("https://raw.github.com/asgrim/year/master/en/currentYear")).body
-p year # 2025
+p year # 2027
 ```
 
 ### Python
@@ -33,7 +33,7 @@ p year # 2025
 ```python
 import urllib2
 year = urllib2.urlopen('https://raw.github.com/asgrim/year/master/en/currentYear').read(1000).strip()
-print year; # 2025
+print year; # 2027
 ```
 ### JavaScript
 
@@ -41,7 +41,7 @@ print year; # 2025
 // Fetch
 fetch('https://raw.githubusercontent.com/asgrim/year/master/en/currentYear')
     .then(resp => resp.json())
-    .then(year => console.log(year)) // 2025
+    .then(year => console.log(year)) // 2027
 
 // XMLHttpRequest
 let xhr = new XMLHttpRequest()
@@ -51,7 +51,7 @@ xhr.onload = () => {
         console.log(xhr.responseText)
     }
 };
-xhr.send(); // 2020
+xhr.send(); // 2027
 ```
 ### Bash
 
@@ -59,7 +59,7 @@ xhr.send(); // 2020
 #!/bin/bash
 ## Fetch
 page="$(curl -s https://raw.githubusercontent.com/asgrim/year/master/en/currentYear)"
-echo "$page" # 2025
+echo "$page" # 2027
 
 ```
 ## BC Break
